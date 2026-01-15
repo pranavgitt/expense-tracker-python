@@ -1,0 +1,40 @@
+#This app hepls us track our income and manage the budget for students and working professionals
+
+def make_choice():
+    choices = ["add transaction",
+            "delete transaction",
+            "view transactions",
+            "view balance",
+            "view monthly expense"
+    ]
+    for choice in choices:
+        print(choice)
+
+    user_choice = input("Enter what you want to do from the above choices :").strip()
+    if user_choice not in choices:
+        print("Enter a valid choice :")
+        make_choice()
+
+    else:
+        print("Your choice is proceeding")
+
+
+# make_choice()
+
+def enter_transaction():
+    trans = 0
+    transactions =[]
+    while trans < 3:        
+        amount = int(input("Enter Amount Here :"))
+        income_type = input("Transaction type. Expense/Income :").lower().strip()
+        print(f"Transaction no.{trans} Saved.")
+        transactions.append(f"{amount} : {income_type}")
+        
+        trans+=1
+    for transacs in transactions:
+        print(transacs)
+
+enter_transaction()
+
+
+

@@ -1,0 +1,7 @@
+id,date,type,category,amount,note
+16dad799,2026-01-13,expense,Food,2000.0,no
+0dfa387f,2026-01-13,expense,Food,2000.0,the food is not good
+d114bd97,2026-01-13,expense,Travel,4000.0,pune travel
+3afac8c5,2026-01-14,expense,Hotel Stay,4000.0,Hotel bohot mast tha yaar
+4ab53108,2026-01-15,income,Salary,500000.0,I'm Very happy.
+e7558fe6,2026-01-15,expense,Travel,2000.0,Holiday
